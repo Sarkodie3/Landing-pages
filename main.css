@@ -1,0 +1,205 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+:root {
+    --logo-color:  rgba(255, 0, 0, 0.69);
+    --button-red: blue;
+    --border: rgba(0, 0, 0, 0.452)
+}
+
+main .container {
+    display: flex;
+    padding-bottom: 7.5em;
+}
+
+main .container .image-container {
+    /* float: left; */
+}
+
+img {
+    background: linear-gradient(blue, black);
+    position: absolute;
+    width: 50%;
+    height: 100%;
+}
+
+.image {
+    background: linear-gradient(black blue);
+}
+
+.container .signup-form {
+    width: 50%;
+
+    padding: 3em 10em;
+    
+    .logo {
+        font-size: 2em;
+        font-weight: bold;
+        color: blue;
+    }
+    
+    a {
+        text-decoration: none;
+    }
+
+}
+
+.create-account {
+    font-size: 4em;
+    font-weight: bold;
+    padding: 0.3em 0em;
+    color: rgba(2, 2, 12, 0.811);
+}
+
+.form-input input{
+    padding: 1em;
+    width: 27em;
+    border: 1px solid var(--border);
+    outline: none;
+    /* transition: all 1s ease-out; */
+
+    &:focus {
+        outline: none;
+        border: 2px solid blue;
+        /* width: 2em; */
+    }
+}
+
+.continue-button {
+    padding: 1.5em 0em;
+
+    button {
+        padding: 0.9em 11.4em;
+        background-color: var(--button-red);/*rgba(255, 0, 0, 0.858);*/
+        color: white;
+        font-weight: bold;
+        border-radius: 5px;
+        border: none;
+    }
+}
+
+.horizontal-line {
+    border-bottom: 1px solid var(--border);
+    width: 22.5em;
+    padding: 0.7em;
+}
+
+.or-option {
+    display: flex;
+    justify-content: center;
+
+    p {
+        border: 1px solid var(--border);
+        padding: 0.4em 1em;
+        border-radius: 18px;
+        color: var(--border);
+        position: relative;
+        z-index: 1;
+        bottom: 1em;
+        right: 2.6em;
+        background-color: white;
+
+    }
+}
+
+
+.sign-with-google{
+    padding: 1.5em 0em;
+
+    button {
+        padding: 0.9em 8.8em;
+        background-color: white;
+        color: black;
+        font-weight: bold;
+        border-radius: 5px;
+        border: 0.1px solid rgba(0, 0, 0, 0.088);
+        cursor: pointer;
+        transition: all 0.4s;
+    }
+    button:hover {
+        background-color: rgb(247, 245, 245);
+    }
+}
+
+.google-logo{
+    height: 1%;
+    width: 1%;
+
+    z-index: 50;
+    
+    img {
+        height: 1.3em;
+        width: 1.3em;
+        position:relative;
+        bottom: 2em;
+        left: 6em;
+        background: none;
+    }
+}
+
+
+
+/* ============== Footer =============== */
+
+.entire-footer {
+    background-color: rgba(8, 8, 33, 0.856);
+    color: rgba(245, 245, 245, 0.907);
+    padding: 2em;
+}
+
+.footer-container {
+    display: flex;
+    gap: 8em;
+
+}
+
+.footer-container .footer-head {
+   
+
+    p {
+        font-weight: bold;
+    }
+
+}
+
+.footer-content ul {
+    list-style-type: none;
+    padding-top: 2em;
+    padding-bottom: 3em;
+    line-height: 1.5em;
+
+    li a {
+        text-decoration: none;
+          color: rgba(245, 245, 245, 0.907);
+          transition: all 1s;
+    }
+
+    li a:hover{
+        border-bottom: 1px solid white;
+    }
+}
+
+.footer-down .down {
+    display: flex;
+    gap:10em 
+}
+
+.manage-cookies {
+    /* display: flex; */
+    text-align: center;
+    padding-top: 0.5em;
+}
+
+select {
+    background-color: rgba(8, 8, 33, 0.856);;
+    color: rgba(245, 245, 245, 0.907);
+    border: none;
+
+    &:focus {
+        outline: none;
+    }
+}
